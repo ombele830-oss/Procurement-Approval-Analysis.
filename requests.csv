@@ -1,0 +1,9 @@
+request_id,department,category,request_date,status
+R001,Computer Science,Electronics,2026-11-01,Completed
+R002,Mechanical,Equipment,2026-11-02,Completed
+R003,Computer Science,Furniture,2026-11-03,Pending
+R004,Civil,Electronics,2026-11-04,Reopened
+R005,Electrical,Equipment,2026-11-05,Completed
+R006,Mechanical,Furniture,2026-11-06,Pending
+R007,Civil,Electronics,2026-11-07,Completed
+R008,Electrical,Equipment,2026-11-08,Completed

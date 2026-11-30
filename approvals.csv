@@ -1,0 +1,15 @@
+request_id,stage,status,timestamp
+R001,HOD,Approved,2026-11-02
+R001,Finance,Approved,2026-11-04
+R001,Purchase,Approved,2026-11-06
+R002,HOD,Approved,2026-11-03
+R002,Finance,Approved,2026-11-05
+R002,Purchase,Approved,2026-11-12
+R003,HOD,Approved,2026-11-04
+R003,Finance,Pending,
+R004,HOD,Approved,2026-11-06
+R004,Finance,Rejected,2026-11-08
+R004,HOD,Approved,2026-11-10
+R005,HOD,Approved,2026-11-06
+R005,Finance,Approved,2026-11-07
+R005,Purchase,Approved,2026-11-09
